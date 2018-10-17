@@ -1,1 +1,0 @@
-^{\left(L\right)}\ =\ a^{\left(L\right)}\ -\ y^{\left(t\right)}\ 1\ \le t\le m
