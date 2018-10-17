@@ -1,1 +1,1 @@
-δ^L = a<sup>L</sup> - y<sup>t</sup>
+^{\left(L\right)}\ =\ a^{\left(L\right)}\ -\ y^{\left(t\right)}\ 1\ \le t\le m
