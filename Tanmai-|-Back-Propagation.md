@@ -1,1 +1,1 @@
-&delta
+δ^L = a<sup>L</sup> - y<sup>t</sup>
